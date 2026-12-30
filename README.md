@@ -1,5 +1,9 @@
 # Codex workspace template
 
+## 紹介動画
+
+https://github.com/user-attachments/assets/4dda9141-e319-4db8-b154-c20a8f75745c
+
 Prepare a project workspace before handing an implementation task to Codex. This is a **template**, not an application or benchmark. It supplies PowerShell wrappers, a download manifest, and a handoff checklist; each new project must add its own code, environment, and verification.
 
 **Status:** usable starting point. Docker-based end-to-end preparation depends on a project-specific Compose file and Docker Desktop. No performance or time savings have been measured.
