@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/c24fd229-5ccf-4431-9b36-70c13ea369ec
+https://github.com/user-attachments/assets/c7d124ef-09be-42c5-bc97-6d903b386886
 
 Prepare a project workspace before handing an implementation task to Codex. This is a **template**, not an application or benchmark. It supplies PowerShell wrappers, a download manifest, and a handoff checklist; each new project must add its own code, environment, and verification.
 
